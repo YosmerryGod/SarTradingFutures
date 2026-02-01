@@ -1,0 +1,68 @@
+{
+  "name": "trading-bot",
+  "version": "1.0.0",
+  "description": "Automated Trading Bot with Telegram Commands & SQLite Database",
+  "main": "bot.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "pm2 start bot.js --name trading-bot --watch --ignore-watch='logs|node_modules|trading_bot.db'",
+    "stop": "pm2 stop trading-bot",
+    "restart": "pm2 restart trading-bot",
+    "delete": "pm2 delete trading-bot",
+    "logs": "pm2 logs trading-bot",
+    "monit": "pm2 monit",
+    "save": "pm2 save",
+    "resurrect": "pm2 resurrect",
+    "dev": "node bot.js",
+    "clean-logs": "rm -rf logs/*",
+    "db-backup": "cp trading_bot.db trading_bot.db.backup",
+    "db-reset": "rm trading_bot.db"
+  },
+  "keywords": [
+    "trading",
+    "bot",
+    "binance",
+    "telegram",
+    "cryptocurrency",
+    "sar",
+    "atr",
+    "ema"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "sqlite3": "^5.1.6"
+  },
+  "devDependencies": {
+    "pm2": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "pm2": {
+    "apps": [
+      {
+        "name": "trading-bot",
+        "script": "bot.js",
+        "watch": true,
+        "ignore_watch": [
+          "logs",
+          "node_modules",
+          "trading_bot.db"
+        ],
+        "max_memory_restart": "500M",
+        "error_file": "logs/pm2_error.log",
+        "out_file": "logs/pm2_out.log",
+        "time": true,
+        "autorestart": true,
+        "max_restarts": 10,
+        "min_uptime": "10s",
+        "restart_delay": 4000,
+        "kill_timeout": 5000,
+        "listen_timeout": 3000,
+        "shutdown_with_message": true
+      }
+    ]
+  }
+}

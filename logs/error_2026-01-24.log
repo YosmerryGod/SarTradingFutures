@@ -1,0 +1,20 @@
+[2026-01-24T09:33:15.698Z] ERROR: Telegram send failed | {"error":"Request failed with status code 400"}
+[2026-01-24T09:33:25.326Z] ERROR: Telegram send failed | {"error":"Request failed with status code 400"}
+[2026-01-24T09:33:45.802Z] ERROR: Telegram send failed | {"error":"Request failed with status code 400"}
+[2026-01-24T10:56:10.225Z] ERROR: Telegram send failed | {"error":"Request failed with status code 400"}
+[2026-01-24T20:03:59.747Z] ERROR: Telegram send failed | {"error":"Request failed with status code 400"}
+[2026-01-24T20:04:27.776Z] ERROR: Telegram send failed | {"error":"Request failed with status code 400"}
+[2026-01-25T02:51:37.287Z] ERROR: Telegram send failed | {"error":"Request failed with status code 400"}
+[2026-01-25T04:32:08.544Z] ERROR: Telegram send failed | {"error":"Request failed with status code 400"}
+[2026-01-25T04:32:18.716Z] ERROR: Telegram send failed | {"error":"Request failed with status code 400"}
+[2026-01-27T09:32:24.254Z] ERROR: Telegram send failed | {"error":"read ECONNRESET"}
+[2026-01-27T17:05:07.453Z] ERROR: Telegram polling error | {"error":"timeout of 35000ms exceeded"}
+[2026-01-27T21:25:17.454Z] ERROR: Telegram polling error | {"error":"read ECONNRESET"}
+[2026-01-28T12:47:11.758Z] ERROR: Telegram polling error | {"error":"timeout of 35000ms exceeded"}
+[2026-01-29T07:10:22.815Z] ERROR: Telegram send failed | {"error":"read ECONNRESET"}
+[2026-01-31T04:16:52.067Z] ERROR: Telegram polling error | {"error":"timeout of 35000ms exceeded"}
+[2026-01-31T18:43:47.111Z] ERROR: Telegram send failed | {"error":"read ECONNRESET"}
+[2026-01-31T22:11:23.858Z] ERROR: Telegram send failed | {"error":"Request failed with status code 400"}
+[2026-02-01T04:46:17.216Z] ERROR: Telegram polling error | {"error":"timeout of 35000ms exceeded"}
+[2026-02-01T04:46:31.917Z] ERROR: Telegram polling error | {"error":"Request failed with status code 409"}
+[2026-02-01T05:12:45.261Z] ERROR: Telegram send failed | {"error":"Request failed with status code 400"}
